@@ -22,14 +22,14 @@ export default function PlatformSelector() {
   if (error) return null;
 
   return (
-    <Field>
+    <Field className="w-full md:w-60">
       <FieldLabel className="text-muted-foreground">Platform:</FieldLabel>
 
       <Select
         value={selectedPlatformId?.toString() || ""}
         onValueChange={(value) => setPlatformId(value ? +value : undefined)}
       >
-        <SelectTrigger className="w-full md:w-60">
+        <SelectTrigger>
           <SelectValue placeholder="All" />
         </SelectTrigger>
 
