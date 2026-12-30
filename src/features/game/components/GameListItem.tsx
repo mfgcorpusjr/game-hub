@@ -26,7 +26,7 @@ export default function GameListItem({ game }: Props) {
         <CardContent className="space-y-4">
           <div className="flex justify-between items-start gap-8">
             <GamePlatforms
-              platforms={game.parent_platforms.map(({ platform }) => platform)}
+              platforms={game.parent_platforms?.map(({ platform }) => platform)}
             />
 
             <GameScore score={game.metacritic} />

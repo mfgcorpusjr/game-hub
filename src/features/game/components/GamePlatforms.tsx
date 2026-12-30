@@ -14,7 +14,7 @@ import { BsNintendoSwitch, BsGlobe } from "react-icons/bs";
 import type { Platform } from "@/features/platform/utils/types";
 
 type Props = {
-  platforms: Platform[];
+  platforms?: Platform[];
 };
 
 const iconMap: { [key: string]: IconType } = {
@@ -37,7 +37,7 @@ const iconMap: { [key: string]: IconType } = {
 export default function GamePlatforms({ platforms }: Props) {
   return (
     <div className="flex flex-wrap items-center gap-4">
-      {platforms.map((platform) => {
+      {platforms?.map((platform) => {
         const Icon = iconMap[platform.slug];
 
         return (

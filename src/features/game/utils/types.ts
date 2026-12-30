@@ -11,7 +11,7 @@ export type Game = {
   slug: string;
   name: string;
   background_image: string | null;
-  parent_platforms: { platform: Platform }[];
+  parent_platforms?: { platform: Platform }[];
   metacritic: number | null;
   description_raw: string;
   genres: Genre[];

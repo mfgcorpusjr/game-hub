@@ -12,7 +12,7 @@ export default function GameAttributeList({ game }: Props) {
     <div className="grid sm:grid-cols-2 gap-8">
       <GameAttributeListItem title="Platforms">
         <ul>
-          {game.parent_platforms.map(({ platform }) => (
+          {game.parent_platforms?.map(({ platform }) => (
             <li key={platform.id}>{platform.name}</li>
           ))}
         </ul>
