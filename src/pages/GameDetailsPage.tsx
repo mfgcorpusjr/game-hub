@@ -2,6 +2,7 @@ import { useParams } from "react-router";
 
 import Loader from "@/components/Loader";
 import ExpandableText from "@/components/ExpandableText";
+import GameAttributeList from "@/features/game/components/GameAttributeList";
 
 import useGame from "@/features/game/hooks/useGame";
 
@@ -20,6 +21,8 @@ export default function GameDetailsPage() {
         <h2 className="text-3xl font-bold">{data.name}</h2>
 
         <ExpandableText>{data.description_raw}</ExpandableText>
+
+        <GameAttributeList game={data} />
       </section>
 
       <section className="flex-1">Right</section>

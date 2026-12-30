@@ -19,10 +19,10 @@ export default function ExpandableText({ children, maxChars = 300 }: Props) {
   const text = isExpanded ? children : `${children.slice(0, maxChars)}...`;
 
   return (
-    <div className="space-y-2">
+    <div className="space-y-1">
       <p className="leading-7">{text}</p>
 
-      <Button onClick={handleToggleIsExpanded} size="xs">
+      <Button onClick={handleToggleIsExpanded} size="xs" variant="secondary">
         {isExpanded ? "Show less" : "Show more"}
       </Button>
     </div>
