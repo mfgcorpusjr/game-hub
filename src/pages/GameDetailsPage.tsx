@@ -3,6 +3,7 @@ import { useParams } from "react-router";
 import Loader from "@/components/Loader";
 import ExpandableText from "@/components/ExpandableText";
 import GameAttributeList from "@/features/game/components/GameAttributeList";
+import GameMovie from "@/features/movie/components/GameMovie";
 
 import useGame from "@/features/game/hooks/useGame";
 
@@ -25,7 +26,9 @@ export default function GameDetailsPage() {
         <GameAttributeList game={data} />
       </section>
 
-      <section className="flex-1">Right</section>
+      <section className="flex-1">
+        <GameMovie id={data.id} />
+      </section>
     </main>
   );
 }
