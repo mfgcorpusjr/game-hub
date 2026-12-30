@@ -20,7 +20,7 @@ export default function SearchGamesForm() {
 
   useEffect(() => {
     inputRef.current!.value = search || "";
-  }, []);
+  }, [search]);
 
   const handleSearch = (e: React.SubmitEvent) => {
     e.preventDefault();
