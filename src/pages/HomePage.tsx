@@ -1,4 +1,5 @@
 import GenreList from "@/features/genre/components/GenreList";
+import GameHeading from "@/features/game/components/GameHeading";
 import PlatformSelector from "@/features/platform/components/PlatformSelector";
 import OrderingSelector from "@/features/game/components/OrderingSelector";
 import GameList from "@/features/game/components/GameList";
@@ -13,6 +14,8 @@ export default function HomePage() {
       </aside>
 
       <section className="md:col-span-9 lg:col-span-10 space-y-8">
+        <GameHeading />
+
         <div className="flex flex-col md:flex-row items-center gap-4">
           <PlatformSelector />
 
