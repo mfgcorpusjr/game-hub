@@ -2,6 +2,7 @@ import InfiniteScroll from "react-infinite-scroll-component";
 
 import Loader from "@/components/Loader";
 import GameListItem from "@/features/game/components/GameListItem";
+import GameListItemSkeleton from "@/features/game/components/GameListItemSkeleton";
 
 import useGames from "@/features/game/hooks/useGames";
 
@@ -21,6 +22,11 @@ export default function GameList() {
       loader={<Loader />}
     >
       <ul className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
+        {isLoading &&
+          Array.from({ length: 10 }).map((_, index) => (
+            <GameListItemSkeleton key={index} />
+          ))}
+
         {data?.pages.map((page) =>
           page.results.map((game) => (
             <GameListItem key={game.id} game={game} />
