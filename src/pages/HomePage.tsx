@@ -1,4 +1,5 @@
 import GenreList from "@/features/genre/components/GenreList";
+import PlatformSelector from "@/features/platform/components/PlatformSelector";
 import GameList from "@/features/game/components/GameList";
 
 export default function HomePage() {
@@ -10,7 +11,9 @@ export default function HomePage() {
         <GenreList />
       </aside>
 
-      <section className="md:col-span-9 lg:col-span-10">
+      <section className="md:col-span-9 lg:col-span-10 space-y-8">
+        <PlatformSelector />
+
         <GameList />
       </section>
     </main>
