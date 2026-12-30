@@ -1,5 +1,6 @@
 import { Card, CardHeader, CardContent } from "@/components/ui/card";
 import GamePlatforms from "@/features/game/components/GamePlatforms";
+import GameScore from "@/features/game/components/GameScore";
 
 import type { Game } from "@/features/game/utils/types";
 import { getCroppedImageUrl } from "@/utils/image";
@@ -20,10 +21,12 @@ export default function GameListItem({ game }: Props) {
       </CardHeader>
 
       <CardContent className="space-y-4">
-        <div className="flex items-start gap-8">
+        <div className="flex justify-between items-start gap-8">
           <GamePlatforms
             platforms={game.parent_platforms.map(({ platform }) => platform)}
           />
+
+          <GameScore score={game.metacritic} />
         </div>
 
         <h4 className="text-lg font-bold">{game.name}</h4>

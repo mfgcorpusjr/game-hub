@@ -6,4 +6,5 @@ export type Game = {
   name: string;
   background_image: string | null;
   parent_platforms: { platform: Platform }[];
+  metacritic: number | null;
 };
