@@ -4,6 +4,7 @@ import Loader from "@/components/Loader";
 import ExpandableText from "@/components/ExpandableText";
 import GameAttributeList from "@/features/game/components/GameAttributeList";
 import GameMovie from "@/features/movie/components/GameMovie";
+import GameScreenshots from "@/features/screenshot/components/GameScreenshots";
 
 import useGame from "@/features/game/hooks/useGame";
 
@@ -26,8 +27,10 @@ export default function GameDetailsPage() {
         <GameAttributeList game={data} />
       </section>
 
-      <section className="flex-1">
+      <section className="flex-1 space-y-8">
         <GameMovie id={data.id} />
+
+        <GameScreenshots id={data.id} />
       </section>
     </main>
   );
