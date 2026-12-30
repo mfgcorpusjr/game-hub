@@ -1,4 +1,5 @@
 import GenreList from "@/features/genre/components/GenreList";
+import GameList from "@/features/game/components/GameList";
 
 export default function HomePage() {
   return (
@@ -9,7 +10,9 @@ export default function HomePage() {
         <GenreList />
       </aside>
 
-      <section className="md:col-span-9 lg:col-span-10">Section</section>
+      <section className="md:col-span-9 lg:col-span-10">
+        <GameList />
+      </section>
     </main>
   );
 }
