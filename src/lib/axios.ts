@@ -2,9 +2,8 @@ import axios from "axios";
 
 const api = axios.create({
   baseURL: "https://api.rawg.io/api",
-  withCredentials: true,
   params: {
-    key: import.meta.env.API_KEY,
+    key: import.meta.env.VITE_API_KEY,
   },
 });
 

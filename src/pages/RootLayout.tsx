@@ -8,7 +8,9 @@ export default function RootLayout() {
     <Container className="space-y-8">
       <NavBar />
 
-      <Outlet />
+      <div className="pb-8">
+        <Outlet />
+      </div>
     </Container>
   );
 }
